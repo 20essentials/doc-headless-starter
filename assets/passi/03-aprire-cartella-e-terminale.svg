@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <rect width="760" height="340" rx="14" fill="#1e293b"/>
+  <rect width="760" height="40" rx="14" fill="#0f172a"/>
+  <rect y="26" width="760" height="14" fill="#0f172a"/>
+  <text x="20" y="26" font-family="Arial, sans-serif" font-size="14" fill="#cbd5e1">VS Code - progetto</text>
+  <rect x="12" y="52" width="270" height="276" rx="8" fill="#0f172a"/>
+  <text x="24" y="76" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#38bdf8">ESPLORA RISORSE</text>
+  <text x="24" y="84" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">PROGETTO</text>
+  <text x="24" y="112" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">  .opencode</text>
+  <text x="24" y="140" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">  src</text>
+  <text x="24" y="168" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">  package.json</text>
+  <text x="24" y="196" font-family="Consolas, monospace" font-size="14" fill="#cbd5e1">  wix.config.json</text>
+  <rect x="294" y="180" width="454" height="148" rx="8" fill="#020617"/>
+  <text x="320" y="202" font-family="Arial, sans-serif" font-size="12" fill="#64748b">TERMINALE INTEGRATO</text>
+  <text x="320" y="210" font-family="Consolas, monospace" font-size="13" fill="#94a3b8">PS C:/progetto&gt; Ctrl+J</text>
+  <text x="320" y="236" font-family="Consolas, monospace" font-size="13" fill="#94a3b8">PS C:/progetto&gt; _</text>
+</svg>
