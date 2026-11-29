@@ -26,11 +26,11 @@ Per aprire l'interfaccia ti basta:
 ```powershell
 opencode
 ```
-![1](assets\opencode\1.jpg)
+![1](assets/opencode/1.jpg)
 
 Risultato
 
-![2](assets\opencode\2.jpg)
+![2](assets/opencode/2.jpg)
 
 
 Passo successivo: [11-collegare-un-modello.md](11-collegare-un-modello.md).
