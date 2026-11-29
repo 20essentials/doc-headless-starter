@@ -3,7 +3,7 @@
 Nel terminale del progetto esegui:
 
 ```powershell
-npm run dev:fg
+npm run dev
 ```
 
 Attendi il messaggio `ready in ... ms`, poi apri http://localhost:4321 nel browser.

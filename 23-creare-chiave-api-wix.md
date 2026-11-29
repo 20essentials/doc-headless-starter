@@ -2,6 +2,8 @@
 
 Per collegare OpenCode a Wix servono due valori: il token MCP e l'ID account.
 
+Nota: Se non hai accesso a questo, chiedi al proprietario del dashboard di farlo
+
 Apri **Impostazioni Account → Chiavi API**. L'ID account si trova in quella pagina; il token si crea con **Genera Chiave API**. Dai un nome alla chiave, scegli il sito e i permessi, poi genera la chiave e conferma il codice ricevuto via email.
 
 ![Impostazioni Account](assets/wix-mcp/impostazioni-account.jpg)

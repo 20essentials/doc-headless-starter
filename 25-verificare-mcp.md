@@ -8,6 +8,8 @@ opencode mcp list
 
 Devono comparire `wix-mcp` e `chrome-devtools`.
 
+Esempio:
+
 ![Risultato finale](assets/random/result.jpg)
 
 Se uno dei due manca, controlla che il file sia stato salvato nella cartella `.opencode` del progetto e riprova.
