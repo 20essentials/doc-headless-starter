@@ -6,6 +6,8 @@ Nel terminale integrato di VS Code esegui:
 winget install --id Git.Git -e --source winget
 ```
 
+![1](assets\random\git-install.jpg)
+
 Se `winget` non è disponibile, scarica l'installer per Windows da https://git-scm.com/download/win e avvialo lasciando le opzioni predefinite.
 
 Verifica:
