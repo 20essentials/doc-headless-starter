@@ -17,6 +17,7 @@ Apri **Impostazioni Account → Chiavi API**. L'ID account si trova in quella pa
 
 ![Permessi della chiave](assets/wix-mcp/permessi.jpg)
 
+Dopo fare click in "Genera Chiave"
 ![Genera la chiave](assets/wix-mcp/genera-chiave.jpg)
 🔴Copia: Authorization Key
 
