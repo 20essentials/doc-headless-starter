@@ -14,6 +14,13 @@ node -v
 npm -v
 ```
 
-Devono comparire due numeri di versione.
+Devono comparire due righe simili a queste:
+
+```text
+v24.22.3
+11.5.2
+```
+
+I numeri possono essere diversi: l'importante è che compaiano due righe e non un errore.
 
 Passo successivo: [10-installare-opencode.md](10-installare-opencode.md).

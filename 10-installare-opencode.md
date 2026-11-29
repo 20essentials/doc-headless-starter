@@ -12,6 +12,14 @@ Verifica:
 opencode --version
 ```
 
+Deve comparire un numero, per esempio:
+
+```text
+1.18.35
+```
+
+Il numero può essere diverso: l'importante è che non compaia un errore.
+
 Per aprire l'interfaccia ti basta:
 
 ```powershell

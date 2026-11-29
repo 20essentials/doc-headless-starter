@@ -11,6 +11,17 @@ Prima di passare al progetto, verifica che tutti gli strumenti rispondano nel te
 | `npm -v` | la versione di npm |
 | `opencode --version` | la versione di OpenCode |
 
+Esempio di risultato (i numeri e il nome dell'account possono essere diversi):
+
+```text
+git version 2.51.0.windows.1
+Logged in to github.com account <il-tuo-account>
+pnpm 11.1.1
+v24.22.3
+11.5.2
+1.18.35
+```
+
 Se un comando risponde "command not found", chiudi e riapri il terminale, poi riprova.
 
 Passo successivo: [13-scaricare-il-progetto.md](13-scaricare-il-progetto.md).
