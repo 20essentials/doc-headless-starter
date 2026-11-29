@@ -7,6 +7,10 @@ Per usare OpenCode scegli una delle due opzioni:
 
 Dentro OpenCode usa `/connect` per scegliere il provider e incollare la chiave.
 
+![1](assets/random/op1.jpg)
+![2](assets/random/op2.jpg)
+![3](assets/random/op3.jpg)
+
 Verifica: il modello scelto compare nella barra di OpenCode e puoi inviare un messaggio di prova.
 
 Passo successivo: [12-controllo-finale-requisiti.md](12-controllo-finale-requisiti.md).
