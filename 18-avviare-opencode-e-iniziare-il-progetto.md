@@ -8,11 +8,13 @@ opencode
 
 Dentro OpenCode scrivi:
 
+> L'utente deve attendere che i comandi appariscano; se non compaiono, attendere 30 secondi prima di usare il comando.
+
 ```text
 /start-init-project
 ```
 
-Il comando controlla che la versione di Node.js installata sia quella indicata in `.nvmrc`, installa le dipendenze e verifica che il progetto sia pronto. Lo stesso repository verrà usato da `/commit-and-deploy` nel passo 30.
+Il comando controlla che la versione di Node.js installata sia quella indicata in `.nvmrc`, installa le dipendenze e verifica che il progetto sia pronto. 
 
 Verifica: OpenCode conferma che dipendenze e versione di Node.js sono corrette.
 
