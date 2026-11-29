@@ -12,4 +12,4 @@ Prima di lanciarlo, verifica che i file privati (`.env.local` e `.opencode/openc
 
 Verifica: OpenCode mostra l'esito del commit e del push su `main`.
 
-Passo successivo: [31-verificare-esito-e-accesso-github.md](C:\Users\amoil\Desktop\CONFIG-\31-verificare-esito-e-accesso-github.md).
+Passo successivo: [31-verificare-esito-e-accesso-github.md](31-verificare-esito-e-accesso-github.md).

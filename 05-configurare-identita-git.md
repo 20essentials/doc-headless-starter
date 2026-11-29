@@ -15,4 +15,4 @@ git config --global --list
 
 Devono comparire `user.name` e `user.email` con i valori inseriti.
 
-Passo successivo: [06-installare-github-cli.md](C:\Users\amoil\Desktop\CONFIG-\06-installare-github-cli.md).
+Passo successivo: [06-installare-github-cli.md](06-installare-github-cli.md).

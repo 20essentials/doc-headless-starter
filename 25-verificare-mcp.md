@@ -8,8 +8,8 @@ opencode mcp list
 
 Devono comparire `wix-mcp` e `chrome-devtools`.
 
-![Risultato finale](assets\wix-mcp\mcp-list.jpg)
+![Risultato finale](assets/wix-mcp/mcp-list.jpg)
 
 Se uno dei due manca, controlla che il file sia stato salvato nella cartella `.opencode` del progetto e riprova.
 
-Passo successivo: [26-avviare-il-sito-locale.md](C:\Users\amoil\Desktop\CONFIG-\26-avviare-il-sito-locale.md).
+Passo successivo: [26-avviare-il-sito-locale.md](26-avviare-il-sito-locale.md).

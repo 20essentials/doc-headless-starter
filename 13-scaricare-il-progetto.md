@@ -12,4 +12,4 @@ Apri il link, clicca **Code → Download ZIP**. Finisce nella cartella **Downloa
 
 Verifica: il file `.zip` è presente nella cartella **Download**.
 
-Passo successivo: [14-estrarre-il-progetto.md](C:\Users\amoil\Desktop\CONFIG-\14-estrarre-il-progetto.md).
+Passo successivo: [14-estrarre-il-progetto.md](14-estrarre-il-progetto.md).

@@ -16,4 +16,4 @@ npm -v
 
 Devono comparire due numeri di versione.
 
-Passo successivo: [10-installare-opencode.md](C:\Users\amoil\Desktop\CONFIG-\10-installare-opencode.md).
+Passo successivo: [10-installare-opencode.md](10-installare-opencode.md).

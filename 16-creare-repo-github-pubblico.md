@@ -18,4 +18,4 @@ git remote -v
 
 Deve comparire `origin` con l'URL del nuovo repository.
 
-Passo successivo: [17-push-iniziale-su-main.md](C:\Users\amoil\Desktop\CONFIG-\17-push-iniziale-su-main.md).
+Passo successivo: [17-push-iniziale-su-main.md](17-push-iniziale-su-main.md).

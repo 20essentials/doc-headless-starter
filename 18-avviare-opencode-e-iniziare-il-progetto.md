@@ -16,4 +16,4 @@ Il comando controlla che la versione di Node.js installata sia quella indicata i
 
 Verifica: OpenCode conferma che dipendenze e versione di Node.js sono corrette.
 
-Passo successivo: [19-verificare-accesso-wix.md](C:\Users\amoil\Desktop\CONFIG-\19-verificare-accesso-wix.md).
+Passo successivo: [19-verificare-accesso-wix.md](19-verificare-accesso-wix.md).

@@ -16,4 +16,4 @@ Se vuoi annullare l'annullamento, usa:
 
 Verifica: la sezione aggiunta non compare più nel browser dopo aver aggiornato la pagina.
 
-Passo successivo: [30-committare-e-deployare.md](C:\Users\amoil\Desktop\CONFIG-\30-committare-e-deployare.md).
+Passo successivo: [30-committare-e-deployare.md](30-committare-e-deployare.md).

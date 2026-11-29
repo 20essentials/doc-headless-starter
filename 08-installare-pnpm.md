@@ -14,4 +14,4 @@ pnpm -v
 
 Se il comando non viene trovato, riapri VS Code e riprova.
 
-Passo successivo: [09-installare-node-e-npm.md](C:\Users\amoil\Desktop\CONFIG-\09-installare-node-e-npm.md).
+Passo successivo: [09-installare-node-e-npm.md](09-installare-node-e-npm.md).

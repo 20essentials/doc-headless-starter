@@ -6,4 +6,4 @@ Se non hai accesso alla dashboard, chiedi al proprietario di invitarti come coll
 
 Verifica: apri `wix.config.json` nella cartella del progetto e segnala all'owner il sito a cui serve l'accesso.
 
-Passo successivo: [20-wix-login.md](C:\Users\amoil\Desktop\CONFIG-\20-wix-login.md).
+Passo successivo: [20-wix-login.md](20-wix-login.md).

@@ -11,4 +11,4 @@ Se `winget` non è disponibile, scarica l'installer Windows da https://cli.githu
 
 Verifica: `gh --version` mostra la versione installata.
 
-Passo successivo: [07-accedere-a-github.md](C:\Users\amoil\Desktop\CONFIG-\07-accedere-a-github.md).
+Passo successivo: [07-accedere-a-github.md](07-accedere-a-github.md).

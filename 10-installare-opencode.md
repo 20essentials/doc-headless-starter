@@ -18,4 +18,4 @@ Per aprire l'interfaccia ti basta:
 opencode
 ```
 
-Passo successivo: [11-collegare-un-modello.md](C:\Users\amoil\Desktop\CONFIG-\11-collegare-un-modello.md).
+Passo successivo: [11-collegare-un-modello.md](11-collegare-un-modello.md).

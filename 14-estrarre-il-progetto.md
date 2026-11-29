@@ -4,8 +4,8 @@ Apri **Download**, fai clic destro sul `.zip` e scegli **Estrai tutto…**. Come
 
 Dentro trovi una cartella con il codice del progetto: apri quella in VS Code con **File → Apri cartella…**. Il terminale integrato (**Ctrl+J**) si apre dentro la cartella del progetto.
 
-![Esempio di progetto aperto in VS Code](assets\vs-code\progetto-aperto.jpg)
+![Esempio di progetto aperto in VS Code](assets/vs-code/progetto-aperto.jpg)
 
 Verifica: nel terminale integrato sei dentro la cartella che contiene `package.json`.
 
-Passo successivo: [15-inizializzare-repository-git.md](C:\Users\amoil\Desktop\CONFIG-\15-inizializzare-repository-git.md).
+Passo successivo: [15-inizializzare-repository-git.md](15-inizializzare-repository-git.md).

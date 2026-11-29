@@ -22,4 +22,4 @@ gh auth status
 
 Se hai risposto `N` alla domanda sulle credenziali Git, esegui `gh auth setup-git` prima di fare il primo push.
 
-Passo successivo: [08-installare-pnpm.md](C:\Users\amoil\Desktop\CONFIG-\08-installare-pnpm.md).
+Passo successivo: [08-installare-pnpm.md](08-installare-pnpm.md).

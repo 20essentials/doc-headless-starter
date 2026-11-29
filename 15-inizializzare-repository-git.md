@@ -18,4 +18,4 @@ git status -sb
 
 Deve comparire `## main` e nessun file in attesa di commit.
 
-Passo successivo: [16-creare-repo-github-pubblico.md](C:\Users\amoil\Desktop\CONFIG-\16-creare-repo-github-pubblico.md).
+Passo successivo: [16-creare-repo-github-pubblico.md](16-creare-repo-github-pubblico.md).

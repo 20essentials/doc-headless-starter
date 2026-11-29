@@ -10,4 +10,4 @@ Il comando crea `.env.local`, il file con i valori del progetto. È ignorato da 
 
 Verifica: nella cartella del progetto compare `.env.local`. `git status -sb` non lo mostra tra i file da committare.
 
-Passo successivo: [22-copiare-opencode-example-json.md](C:\Users\amoil\Desktop\CONFIG-\22-copiare-opencode-example-json.md).
+Passo successivo: [22-copiare-opencode-example-json.md](22-copiare-opencode-example-json.md).

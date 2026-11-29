@@ -12,4 +12,4 @@ Per fermare il server premi **Ctrl+C** nel terminale in cui lo hai avviato. Se l
 
 Verifica: la home page del progetto compare nel browser su `localhost:4321`.
 
-Passo successivo: [27-chiedere-una-modifica-ad-opencode.md](C:\Users\amoil\Desktop\CONFIG-\27-chiedere-una-modifica-ad-opencode.md).
+Passo successivo: [27-chiedere-una-modifica-ad-opencode.md](27-chiedere-una-modifica-ad-opencode.md).

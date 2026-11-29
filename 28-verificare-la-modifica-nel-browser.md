@@ -12,4 +12,4 @@ Se la sezione non compare, chiedi a OpenCode di controllare il file modificato e
 
 Verifica: la nuova sezione con la foto dell'orso è visibile nella home page.
 
-Passo successivo: [29-annullare-ultima-modifica.md](C:\Users\amoil\Desktop\CONFIG-\29-annullare-ultima-modifica.md).
+Passo successivo: [29-annullare-ultima-modifica.md](29-annullare-ultima-modifica.md).

@@ -9,4 +9,4 @@ Dentro OpenCode usa `/connect` per scegliere il provider e incollare la chiave.
 
 Verifica: il modello scelto compare nella barra di OpenCode e puoi inviare un messaggio di prova.
 
-Passo successivo: [12-controllo-finale-requisiti.md](C:\Users\amoil\Desktop\CONFIG-\12-controllo-finale-requisiti.md).
+Passo successivo: [12-controllo-finale-requisiti.md](12-controllo-finale-requisiti.md).

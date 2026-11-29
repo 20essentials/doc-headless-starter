@@ -16,4 +16,4 @@ OpenCode individua i file da modificare, li aggiorna e ti mostra cosa ha fatto.
 
 Verifica: OpenCode elenca i file modificati al termine della risposta.
 
-Passo successivo: [28-verificare-la-modifica-nel-browser.md](C:\Users\amoil\Desktop\CONFIG-\28-verificare-la-modifica-nel-browser.md).
+Passo successivo: [28-verificare-la-modifica-nel-browser.md](28-verificare-la-modifica-nel-browser.md).

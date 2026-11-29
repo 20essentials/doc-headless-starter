@@ -16,4 +16,4 @@ git status -sb
 
 Deve comparire `## main...origin/main`.
 
-Passo successivo: [18-avviare-opencode-e-iniziare-il-progetto.md](C:\Users\amoil\Desktop\CONFIG-\18-avviare-opencode-e-iniziare-il-progetto.md).
+Passo successivo: [18-avviare-opencode-e-iniziare-il-progetto.md](18-avviare-opencode-e-iniziare-il-progetto.md).
