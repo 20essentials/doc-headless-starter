@@ -39,6 +39,7 @@ Configura un progetto headless Wix: la dashboard Wix fornisce contenuti e serviz
 22. [22-copiare-opencode-example-json.md](22-copiare-opencode-example-json.md) — copiare il modello di configurazione
 23. [23-creare-chiave-api-wix.md](23-creare-chiave-api-wix.md) — ottenere token e ID account
 24. [24-configurare-opencode-json.md](24-configurare-opencode-json.md) — inserire i valori nel file JSON
+24.1. [24.1-configurare-wix-api-key-github.md](24.1-configurare-wix-api-key-github.md) — salvare il token come secret GitHub per le Actions
 25. [25-verificare-mcp.md](25-verificare-mcp.md) — controllare `wix-mcp` e `chrome-devtools`
 
 ### 5. Modifica e deploy
