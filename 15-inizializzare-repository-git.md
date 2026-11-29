@@ -10,8 +10,6 @@ git commit -m "Initial commit"
 
 Se `git status` dice che la cartella è già un repository, salta `git init -b main` e esegui solo gli altri due comandi.
 
-![Terminale con git init e primo commit](assets\passi\15-inizializzare-repository-git.svg)
-
 Verifica:
 
 ```powershell

@@ -16,6 +16,4 @@ git --version
 
 Git for Windows include anche **Git Bash**, ma non è obbligatorio usarlo: i comandi Git funzionano anche in PowerShell. Se preferisci Git Bash, apri un nuovo terminale con **Ctrl+J**, clicca sulla freccia accanto al `+` e scegli **Git Bash**.
 
-![Terminale con git --version](assets\passi\04-installare-git.svg)
-
 Passo successivo: [05-configurare-identita-git.md](C:\Users\amoil\Desktop\CONFIG-\05-configurare-identita-git.md).

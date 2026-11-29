@@ -14,8 +14,6 @@ Aggiungi una nuova sezione nella home page con il titolo "Il nostro orso" e una 
 
 OpenCode individua i file da modificare, li aggiorna e ti mostra cosa ha fatto.
 
-![OpenCode con la richiesta della sezione orso](assets\passi\27-chiedere-una-modifica-ad-opencode.svg)
-
 Verifica: OpenCode elenca i file modificati al termine della risposta.
 
 Passo successivo: [28-verificare-la-modifica-nel-browser.md](C:\Users\amoil\Desktop\CONFIG-\28-verificare-la-modifica-nel-browser.md).

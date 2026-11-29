@@ -8,8 +8,6 @@ opencode mcp list
 
 Devono comparire `wix-mcp` e `chrome-devtools`.
 
-![Terminale con opencode mcp list](assets\passi\25-verificare-mcp.svg)
-
 ![Risultato finale](assets\wix-mcp\mcp-list.jpg)
 
 Se uno dei due manca, controlla che il file sia stato salvato nella cartella `.opencode` del progetto e riprova.

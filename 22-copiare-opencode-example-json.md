@@ -8,8 +8,6 @@ cp .opencode/opencode.example.json .opencode/opencode.json
 
 Il file copiato è ignorato da Git e non va condiviso.
 
-![Terminale con cp di opencode.example.json](assets\passi\22-copiare-opencode-example-json.svg)
-
 ![Il file opencode.json nella cartella .opencode](assets\wix-mcp\opencode-json.jpg)
 
 Verifica: `.opencode/opencode.json` esiste ed è pronto da modificare nel passo 24.

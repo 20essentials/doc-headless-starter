@@ -7,8 +7,6 @@ Per usare OpenCode scegli una delle due opzioni:
 
 Dentro OpenCode usa `/connect` per scegliere il provider e incollare la chiave.
 
-![OpenCode con /connect](assets\passi\11-collegare-un-modello.svg)
-
 Verifica: il modello scelto compare nella barra di OpenCode e puoi inviare un messaggio di prova.
 
 Passo successivo: [12-controllo-finale-requisiti.md](C:\Users\amoil\Desktop\CONFIG-\12-controllo-finale-requisiti.md).

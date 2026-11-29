@@ -18,8 +18,6 @@ gh auth setup-git
 
 Poi ripeti `/commit-and-deploy` in OpenCode.
 
-![Terminale con git log, git status e gh auth status](assets\passi\31-verificare-esito-e-accesso-github.svg)
-
 Verifica: la home page pubblicata mostra la modifica richiesta.
 
 Fine della guida.

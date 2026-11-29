@@ -2,8 +2,6 @@
 
 Configura un progetto headless Wix: la dashboard Wix fornisce contenuti e servizi tramite API, il frontend gira in locale e viene pubblicato da GitHub. OpenCode è l'agente che chiede e applica le modifiche.
 
-![Architettura del progetto headless](assets\introduzione\architettura-headless.svg)
-
 ## Indice
 
 ### 1. Introduzione
@@ -51,5 +49,3 @@ Configura un progetto headless Wix: la dashboard Wix fornisce contenuti e serviz
 29. [29-annullare-ultima-modifica.md](C:\Users\amoil\Desktop\CONFIG-\29-annullare-ultima-modifica.md) — usare `/undo` e `/redo`
 30. [30-committare-e-deployare.md](C:\Users\amoil\Desktop\CONFIG-\30-committare-e-deployare.md) — usare `/commit-and-deploy`
 31. [31-verificare-esito-e-accesso-github.md](C:\Users\amoil\Desktop\CONFIG-\31-verificare-esito-e-accesso-github.md) — controllo finale
-
-![Fasi della guida](assets\introduzione\fasi-guida.svg)

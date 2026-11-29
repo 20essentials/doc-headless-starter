@@ -10,8 +10,6 @@ npx wix login
 
 Se devi cambiare account, esegui `npx wix logout` e poi ripeti `npx wix login`.
 
-![Terminale con npx wix login](assets\passi\20-wix-login.svg)
-
 Verifica: il terminale conferma che l'accesso è avvenuto.
 
 Passo successivo: [21-wix-env-pull.md](C:\Users\amoil\Desktop\CONFIG-\21-wix-env-pull.md).

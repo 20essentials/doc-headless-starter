@@ -13,6 +13,4 @@ Prima di passare al progetto, verifica che tutti gli strumenti rispondano nel te
 
 Se un comando risponde "command not found", chiudi e riapri il terminale, poi riprova.
 
-![Controllo finale dei requisiti](assets\passi\12-controllo-finale-requisiti.svg)
-
 Passo successivo: [13-scaricare-il-progetto.md](C:\Users\amoil\Desktop\CONFIG-\13-scaricare-il-progetto.md).

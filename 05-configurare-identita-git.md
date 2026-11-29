@@ -15,6 +15,4 @@ git config --global --list
 
 Devono comparire `user.name` e `user.email` con i valori inseriti.
 
-![Terminale con git config --global --list](assets\passi\05-configurare-identita-git.svg)
-
 Passo successivo: [06-installare-github-cli.md](C:\Users\amoil\Desktop\CONFIG-\06-installare-github-cli.md).

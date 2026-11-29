@@ -10,8 +10,6 @@ Sostituisci `<nome-repo>` con il nome che vuoi dare al repository.
 
 Il repository deve essere **pubblico**: i repository pubblici hanno minuti illimitati di GitHub Actions, mentre quelli privati nel piano gratuito sono limitati a 2.000 minuti al mese.
 
-![Terminale con gh repo create e git remote -v](assets\passi\16-creare-repo-github-pubblico.svg)
-
 Verifica:
 
 ```powershell

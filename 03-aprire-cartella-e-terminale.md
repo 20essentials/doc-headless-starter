@@ -4,8 +4,6 @@ In VS Code scegli **File → Apri cartella…**, seleziona la cartella del proge
 
 Apri il terminale integrato con **Ctrl+J** (oppure dal menu **Terminale → Nuovo terminale**): qui eseguirai i comandi di questa guida.
 
-![Terminale integrato di VS Code](assets\passi\03-aprire-cartella-e-terminale.svg)
-
 ![Esempio reale del terminale](assets\vs-code\terminale-integrato.jpg)
 
 Verifica: il prompt del terminale compare nella parte bassa di VS Code, dentro la cartella del progetto.

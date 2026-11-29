@@ -14,8 +14,6 @@ Se vuoi annullare l'annullamento, usa:
 /redo
 ```
 
-![OpenCode con /undo e /redo](assets\passi\29-annullare-ultima-modifica.svg)
-
 Verifica: la sezione aggiunta non compare più nel browser dopo aver aggiornato la pagina.
 
 Passo successivo: [30-committare-e-deployare.md](C:\Users\amoil\Desktop\CONFIG-\30-committare-e-deployare.md).

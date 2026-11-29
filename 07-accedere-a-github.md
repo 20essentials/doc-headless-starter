@@ -22,6 +22,4 @@ gh auth status
 
 Se hai risposto `N` alla domanda sulle credenziali Git, esegui `gh auth setup-git` prima di fare il primo push.
 
-![Terminale con gh auth login e gh auth status](assets\passi\07-accedere-a-github.svg)
-
 Passo successivo: [08-installare-pnpm.md](C:\Users\amoil\Desktop\CONFIG-\08-installare-pnpm.md).
