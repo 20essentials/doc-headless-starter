@@ -3,7 +3,7 @@
 Nel terminale del progetto esegui:
 
 ```bash
-npm run dev
+npm run dev:fg
 ```
 
 Attendi il messaggio `ready in ... ms`, poi apri http://localhost:4321 nel browser.
