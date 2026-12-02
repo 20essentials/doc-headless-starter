@@ -6,8 +6,6 @@ Nel terminale integrato di VS Code esegui:
 xcode-select --install
 ```
 
-![1](../assets/random/git-install.jpg)
-
 
 Se preferisci installare Git con Homebrew, esegui `brew install git`. Se `brew` non è disponibile, installa prima Homebrew con il comando ufficiale:
 
