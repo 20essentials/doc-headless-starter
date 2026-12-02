@@ -1,0 +1,11 @@
+# 3. Aprire una cartella e il terminale
+
+In VS Code scegli **File → Apri cartella…**, seleziona la cartella del progetto e clicca **Seleziona cartella**. I file compaiono nel pannello **Explorer** (Esplora file) a sinistra e il codice nell'area centrale.
+
+Apri il terminale integrato con **Cmd+J** (oppure **Ctrl+\`**, oppure dal menu **Terminale → Nuovo terminale**): qui eseguirai i comandi di questa guida.
+
+![Esempio reale del terminale](../assets/vs-code/terminale-integrato.jpg)
+
+Verifica: il prompt del terminale compare nella parte bassa di VS Code, dentro la cartella del progetto.
+
+Passo successivo: [04-installare-git.md](04-installare-git.md).

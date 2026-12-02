@@ -1,0 +1,21 @@
+# 16. Creare il repository GitHub pubblico
+
+Crea il repository su GitHub, pubblico e collegato alla cartella locale:
+
+```bash
+gh repo create <nome-repo> --public --source=. --remote=origin
+```
+
+Sostituisci `<nome-repo>` con il nome che vuoi dare al repository.
+
+Il repository deve essere **pubblico**: i repository pubblici hanno minuti illimitati di GitHub Actions, mentre quelli privati nel piano gratuito sono limitati a 2.000 minuti al mese.
+
+Verifica:
+
+```bash
+git remote -v
+```
+
+Deve comparire `origin` con l'URL del nuovo repository.
+
+Passo successivo: [17-push-iniziale-su-main.md](17-push-iniziale-su-main.md).
