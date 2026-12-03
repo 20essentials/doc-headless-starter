@@ -1,52 +1,57 @@
-# Guida passo passo: progetto headless Wix
+# Progetto headless con Wix
 
-Configura un progetto headless Wix: la dashboard Wix fornisce contenuti e servizi tramite API, il frontend gira in locale e viene pubblicato da GitHub. OpenCode è l'agente che chiede e applica le modifiche.
+Questa guida spiega come preparare un ambiente di sviluppo e creare un progetto web la cui interfaccia viene sviluppata in locale, mentre Wix funge da sistema di gestione dei contenuti e dei servizi.
 
-## Indice
+Il flusso è semplice:
 
-### 1. Introduzione
+1. Prepari il computer con gli strumenti necessari.
+2. Scarichi il progetto e lo colleghi a un repository GitHub.
+3. Colleghi il frontend al tuo sito Wix.
+4. Utilizzi OpenCode per modificare il progetto in linguaggio naturale.
+5. Verifichi il risultato in locale e pubblichi le modifiche con GitHub.
 
-1. [01-introduzione.md](01-introduzione.md) — panoramica, strumenti e regole da ricordare
+## Come è organizzata la guida
 
-### 2. Preparazione del PC
+Le istruzioni sono disponibili per i due sistemi operativi supportati:
 
-2. [02-installare-vs-code.md](02-installare-vs-code.md) — installare l'editor
-3. [03-aprire-cartella-e-terminale.md](03-aprire-cartella-e-terminale.md) — aprire la cartella e il terminale integrato
-4. [04-installare-git.md](04-installare-git.md) — installare Git
-5. [05-configurare-identita-git.md](05-configurare-identita-git.md) — nome ed email per i commit
-6. [06-installare-github-cli.md](06-installare-github-cli.md) — installare `gh`
-7. [07-accedere-a-github.md](07-accedere-a-github.md) — autenticarsi e configurare le credenziali Git
-8. [08-installare-pnpm.md](08-installare-pnpm.md) — installare pnpm
-9. [09-installare-node-e-npm.md](09-installare-node-e-npm.md) — installare Node.js LTS e npm
-10. [10-installare-opencode.md](10-installare-opencode.md) — installare OpenCode
-11. [11-collegare-un-modello.md](11-collegare-un-modello.md) — scegliere il provider e incollare la chiave
-12. [12-controllo-finale-requisiti.md](12-controllo-finale-requisiti.md) — verificare tutti gli strumenti
+- [Guida per Windows](windows/01-introduzione.md)
+- [Guida per macOS](mac/01-introduzione.md)
 
-### 3. Creazione del progetto
+Seleziona la versione corretta per il tuo computer. Ogni guida procede passo dopo passo dall'installazione degli strumenti alla pubblicazione del sito.
 
-13. [13-scaricare-il-progetto.md](13-scaricare-il-progetto.md) — scaricare lo ZIP da Drive o GitHub
-14. [14-estrarre-il-progetto.md](14-estrarre-il-progetto.md) — estrarre e aprire in VS Code
-15. [15-inizializzare-repository-git.md](15-inizializzare-repository-git.md) — `git init` e primo commit
-16. [16-creare-repo-github-pubblico.md](16-creare-repo-github-pubblico.md) — creare il repository pubblico
-17. [17-push-iniziale-su-main.md](17-push-iniziale-su-main.md) — collegare `main` a `origin`
-18. [18-avviare-opencode-e-iniziare-il-progetto.md](18-avviare-opencode-e-iniziare-il-progetto.md) — `/start-init-project`
+## Cosa serve
 
-### 4. Collegamento a Wix
+- Un computer con Windows o macOS.
+- Un account Wix con permessi da proprietario o collaboratore sul sito.
+- Un account GitHub.
+- Visual Studio Code e accesso al terminale.
+- Connessione a Internet.
 
-19. [19-verificare-accesso-wix.md](19-verificare-accesso-wix.md) — servono i permessi di owner o collaboratore
-20. [20-wix-login.md](20-wix-login.md) — accedere alla dashboard
-21. [21-wix-env-pull.md](21-wix-env-pull.md) — creare `.env.local`
-22. [22-copiare-opencode-example-json.md](22-copiare-opencode-example-json.md) — copiare il modello di configurazione
-23. [23-creare-chiave-api-wix.md](23-creare-chiave-api-wix.md) — ottenere token e ID account
-24. [24-configurare-opencode-json.md](24-configurare-opencode-json.md) — inserire i valori nel file JSON
-24.1. [24.1-configurare-wix-api-key-github.md](24.1-configurare-wix-api-key-github.md) — salvare il token come secret GitHub per le Actions
-25. [25-verificare-mcp.md](25-verificare-mcp.md) — controllare `wix-mcp` e `chrome-devtools`
+Non è necessario conoscere a livello avanzato Git, Node.js o lo sviluppo web per iniziare: i passaggi indicano quali comandi eseguire e quale risultato aspettarsi.
 
-### 5. Modifica e deploy
+## Strumenti del progetto
 
-26. [26-avviare-il-sito-locale.md](26-avviare-il-sito-locale.md) — avviare il server su `localhost:4321`
-27. [27-chiedere-una-modifica-ad-opencode.md](27-chiedere-una-modifica-ad-opencode.md) — chiedere un cambiamento in linguaggio naturale
-28. [28-verificare-la-modifica-nel-browser.md](28-verificare-la-modifica-nel-browser.md) — controllare il risultato
-29. [29-annullare-ultima-modifica.md](29-annullare-ultima-modifica.md) — usare `/undo` e `/redo`
-30. [30-committare-e-deployare.md](30-committare-e-deployare.md) — usare `/commit-and-deploy`
-31. [31-verificare-esito-e-accesso-github.md](31-verificare-esito-e-accesso-github.md) — controllo finale
+| Strumento | A cosa serve |
+| --- | --- |
+| Wix | Gestisce contenuti, prodotti e servizi accessibili tramite API |
+| Visual Studio Code | Permette di aprire, leggere e modificare i file del progetto |
+| Git e GitHub | Controllano le versioni e pubblicano il codice |
+| Node.js e pnpm | Eseguono il progetto e gestiscono le dipendenze |
+| OpenCode | Aiuta a eseguire modifiche e operazioni ripetitive a partire dalle istruzioni |
+
+## Risultato atteso
+
+Al termine della configurazione avrai:
+
+- Il frontend in esecuzione sul tuo computer.
+- Il progetto collegato al tuo account Wix.
+- Un repository pubblico su GitHub.
+- Un sito pubblicato tramite GitHub Actions.
+- Un flusso di lavoro per modificare, verificare e pubblicare i cambiamenti.
+
+## Inizia
+
+Apri l'introduzione della guida corrispondente al tuo sistema operativo:
+
+- [Inizia su Windows](windows/01-introduzione.md)
+- [Inizia su macOS](mac/01-introduzione.md)
