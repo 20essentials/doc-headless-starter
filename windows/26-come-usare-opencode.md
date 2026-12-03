@@ -7,12 +7,7 @@
 (00:51) Come avviare OpenCode?
 (01:06) Dove inserire il proprio prompt?
 
-<video
-  src="https://video.wixstatic.com/video/600582_44a6507e6875458fb5f395ddadecbcfc/1080p/mp4/file.mp4"
-  controls
-  playsinline
-  preload="metadata"
-  width="100%"
-></video>
+<video src="https://video.wixstatic.com/video/600582_44a6507e6875458fb5f395ddadecbcfc/1080p/mp4/file.mp4" controls playsinline preload="metadata"></video>
+
 
 Passo successivo: [27-chiedere-una-modifica-ad-opencode.md](27-chiedere-una-modifica-ad-opencode.md).
