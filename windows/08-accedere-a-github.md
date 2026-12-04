@@ -1,4 +1,4 @@
-# 7. Accedere a GitHub
+# 8. Accedere a GitHub
 
 Autenticati nello stesso terminale (PowerShell o Git Bash, come preferisci):
 
@@ -22,4 +22,4 @@ gh auth status
 
 Se hai risposto `N` alla domanda sulle credenziali Git, esegui `gh auth setup-git` prima di fare il primo push.
 
-Passo successivo: [08-installare-pnpm.md](08-installare-pnpm.md).
+Passo successivo: [09-controllo-finale-requisiti.md](09-controllo-finale-requisiti.md).

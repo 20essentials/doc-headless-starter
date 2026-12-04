@@ -1,4 +1,4 @@
-# 19. Accedere a Wix e scaricare le variabili del progetto
+# 12. Accedere a Wix e scaricare le variabili del progetto
 
 Nel terminale del progetto esegui:
 
@@ -25,4 +25,4 @@ WIX_CLIENT_SECRET="a122a8de-...."
 
 Verifica: il terminale conferma l'accesso e nella cartella del progetto compare `.env.local`; `git status -sb` non lo mostra tra i file da committare.
 
-Passo successivo: [20-creare-chiave-api-wix.md](20-creare-chiave-api-wix.md).
+Passo successivo: [13-creare-chiave-api-wix.md](13-creare-chiave-api-wix.md).

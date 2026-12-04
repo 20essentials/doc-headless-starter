@@ -24,6 +24,7 @@ Seleziona la versione corretta per il tuo computer. Ogni guida procede passo dop
 - Un computer con Windows o macOS.
 - Un account Wix con permessi da proprietario o collaboratore sul sito.
 - Un account GitHub.
+- Un account OpenCode (oppure un abbonamento OpenCode Go) per collegare un modello.
 - Visual Studio Code e accesso al terminale.
 - Connessione a Internet.
 

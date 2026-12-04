@@ -1,4 +1,4 @@
-# 12. Controllo finale dei requisiti
+# 9. Controllo finale dei requisiti
 
 Prima di passare al progetto, verifica che tutti gli strumenti rispondano nel terminale integrato:
 
@@ -7,7 +7,7 @@ Prima di passare al progetto, verifica che tutti gli strumenti rispondano nel te
 | `git --version` | la versione di Git |
 | `gh auth status` | l'accesso a `github.com` |
 | `pnpm -v` | la versione di pnpm |
-| `node -v` | la versione di Node.js LTS |
+| `node -v` | la versione di Node.js del progetto |
 | `npm -v` | la versione di npm |
 | `opencode --version` | la versione di OpenCode |
 
@@ -24,4 +24,4 @@ v24.22.3
 
 Se un comando risponde "command not found", chiudi e riapri il terminale, poi riprova.
 
-Passo successivo: [13-scaricare-il-progetto.md](13-scaricare-il-progetto.md).
+Passo successivo: [10-inizializzare-repo-github-e-push.md](10-inizializzare-repo-github-e-push.md).

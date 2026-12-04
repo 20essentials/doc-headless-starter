@@ -1,4 +1,4 @@
-# 20. Creare la chiave API Wix
+# 13. Creare la chiave API Wix
 
 Vai al dashboard di Wix
 
@@ -20,4 +20,4 @@ Dopo fare click in "Genera Chiave"
 
 Verifica: hai copiato il token generato 🔴"Authorization Key" serve per il passo successivo.
 
-Passo successivo: [21-configurare-wix-api-key-github.md](21-configurare-wix-api-key-github.md).
+Passo successivo: [14-configurare-wix-api-key-github.md](14-configurare-wix-api-key-github.md).

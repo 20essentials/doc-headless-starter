@@ -1,4 +1,6 @@
-# 22. Come usare opencode
+# 2. Il tuo flusso di lavoro con OpenCode
+
+In questo passo vedi, con dei brevi video, come lavorerai ogni giorno con OpenCode: come aprirlo, come chiedergli una modifica, come vedere l'anteprima in locale e come pubblicare. Non devi fare nulla adesso: serve solo a farti capire il flusso che seguirai alla fine della guida.
 
 ## 🟢 Come utilizzare OpenCode?
 
@@ -76,3 +78,7 @@ Poiché l'agente deve eseguire diversi passaggi, come test, verifiche, ottimizza
 <a href="https://video.wixstatic.com/video/600582_de0d5b91b2ab4fb18aeb29698874a130/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
   <img src="../assets/opencode/video-pagina-dimostrazione.jpg" alt="Guarda il video: La pagina Dimostrazione pubblicata">
 </a>
+
+---
+
+Passo successivo: [03-installare-vs-code.md](03-installare-vs-code.md).

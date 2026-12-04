@@ -1,4 +1,4 @@
-# 5. Configurare l'identità Git
+# 7. Configurare l'identità Git
 
 Prima di fare qualsiasi commit, configura l'identità che comparirà nei commit. Sostituisci i segnaposto con i tuoi dati reali (è consigliato usare la stessa email dell'account GitHub):
 
@@ -15,4 +15,4 @@ git config --global --list
 
 Devono comparire `user.name` e `user.email` con i valori inseriti.
 
-Passo successivo: [06-installare-github-cli.md](06-installare-github-cli.md).
+Passo successivo: [08-accedere-a-github.md](08-accedere-a-github.md).

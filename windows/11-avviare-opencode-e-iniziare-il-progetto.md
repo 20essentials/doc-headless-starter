@@ -1,4 +1,4 @@
-# 18. Avviare OpenCode e iniziare il progetto
+# 11. Avviare OpenCode e iniziare il progetto
 
 Apri la cartella del progetto in VS Code e avvia OpenCode dal terminale integrato:
 
@@ -14,8 +14,8 @@ Dentro OpenCode scrivi:
 /start-init-project
 ```
 
-Il comando controlla che la versione di Node.js installata sia quella indicata in `.nvmrc`, installa le dipendenze e verifica che il progetto sia pronto. 
+Il comando controlla che la versione di Node.js installata sia quella indicata in `.nvmrc`, installa le dipendenze e verifica che il progetto sia pronto.
 
 Verifica: OpenCode conferma che dipendenze e versione di Node.js sono corrette.
 
-Passo successivo: [19-wix-login.md](19-wix-login.md).
+Passo successivo: [12-wix-login.md](12-wix-login.md).

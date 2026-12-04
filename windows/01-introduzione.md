@@ -7,21 +7,19 @@ Questa guida ti accompagna nella configurazione di un **progetto headless Wix**:
 | Strumento | Serve per |
 | --- | --- |
 | Visual Studio Code | aprire e modificare i file del progetto |
-| Git | creare il repository e usare i comandi Git |
-| GitHub CLI (`gh`) | autenticarsi e creare il repository da terminale |
-| pnpm | installare Node.js, npm e OpenCode |
-| Node.js LTS + npm | installare le dipendenze ed eseguire gli script del progetto |
-| OpenCode | l'agente di codice da usare nel progetto |
+| OpenCode | l'agente di codice con cui lavorerai |
+| Git e GitHub CLI (`gh`) | creare il repository e pubblicarlo |
+| pnpm, Node.js e npm | installare le dipendenze ed eseguire il progetto |
 
-Se hai già uno di questi strumenti, salta il suo passo e verificalo con il comando di controllo.
+Git, GitHub CLI, pnpm, Node.js e npm vengono installati automaticamente da OpenCode nel passo 6: non devi eseguire quei comandi a mano.
 
 ## Le fasi della guida
 
 | Fase | Passi | Cosa fai |
 | --- | --- | --- |
-| Preparazione del PC | 2-12 | installi gli strumenti e verifichi che funzionino |
-| Creazione del progetto | 13-18 | scarichi il codice, crei il repository GitHub pubblico e avvii OpenCode |
-| Collegamento a Wix | 19-25 | accedi alla dashboard, scarichi le variabili e configuri gli MCP |
-| Modifica e deploy | 26-31 | chiedi un cambiamento, lo verifichi e lo pubblichi |
+| Flusso di lavoro | 2 | guardi come lavorerai ogni giorno con OpenCode |
+| Preparazione del PC | 3-9 | installi gli strumenti, colleghi il modello e verifichi che tutto funzioni |
+| Progetto e GitHub | 10-11 | crei il repository, pubblichi il progetto e lo avvii con OpenCode |
+| Collegamento a Wix | 12-14 | colleghi il sito Wix e configuri la chiave API |
 
-Passo successivo: [02-installare-vs-code.md](02-installare-vs-code.md).
+Passo successivo: [02-obiettivo-flusso-di-lavoro.md](02-obiettivo-flusso-di-lavoro.md).
