@@ -1,4 +1,4 @@
-# 26. Come usare opencode
+# 22. Come usare opencode
 
 ## 🟢 Come utilizzare OpenCode?
 
