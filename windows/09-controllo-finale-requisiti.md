@@ -24,4 +24,4 @@ v24.22.3
 
 Se un comando risponde "command not found", chiudi e riapri il terminale, poi riprova.
 
-Passo successivo: [10-inizializzare-repo-github-e-push.md](10-inizializzare-repo-github-e-push.md).
+Passo successivo: [10-avviare-opencode-e-iniziare-il-progetto.md](10-avviare-opencode-e-iniziare-il-progetto.md).

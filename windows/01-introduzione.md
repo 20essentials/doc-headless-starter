@@ -19,7 +19,7 @@ Git, GitHub CLI, pnpm, Node.js e npm vengono installati automaticamente da OpenC
 | --- | --- | --- |
 | Flusso di lavoro | 2 | guardi come lavorerai ogni giorno con OpenCode |
 | Preparazione del PC | 3-9 | installi gli strumenti, colleghi il modello e verifichi che tutto funzioni |
-| Progetto e GitHub | 10-11 | crei il repository, pubblichi il progetto e lo avvii con OpenCode |
-| Collegamento a Wix | 12-14 | colleghi il sito Wix e configuri la chiave API |
+| Progetto e GitHub | 10 | avvii OpenCode e inizi il progetto: il comando crea anche il repository GitHub e pubblica il codice |
+| Collegamento a Wix | 11-13 | colleghi il sito Wix e configuri la chiave API |
 
 Passo successivo: [02-obiettivo-flusso-di-lavoro.md](02-obiettivo-flusso-di-lavoro.md).
