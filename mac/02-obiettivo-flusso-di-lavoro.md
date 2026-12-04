@@ -82,6 +82,8 @@ Poiché l'agente deve eseguire diversi passaggi, come test, verifiche, ottimizza
   <img src="../assets/opencode/video-pagina-dimostrazione.jpg" alt="Guarda il video: La pagina Dimostrazione pubblicata">
 </a>
 
+Puoi vedere un esempio del risultato finale: [stefanolunardi.it/dimostrazione](https://www.stefanolunardi.it/dimostrazione).
+
 ---
 
 Passo successivo: [03-installare-vs-code.md](03-installare-vs-code.md).

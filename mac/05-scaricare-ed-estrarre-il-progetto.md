@@ -10,6 +10,8 @@ Apri il link e scarica il file `.zip`. Finisce nella cartella **Download**.
 
 ### Link di GitHub
 
+🟢Link: https://github.com/20essentials/project-1421
+
 Apri il link, clicca **Code → Download ZIP**. Finisce nella cartella **Download**. Non serve clonare: il repository Git verrà creato nel passo 10.
 
 Verifica: il file `.zip` è presente nella cartella **Download**.
