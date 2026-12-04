@@ -8,7 +8,12 @@
 - **(00:51)** Come avviare OpenCode?
 - **(01:06)** Dove inserire il proprio prompt?
 
-[![Guarda il video: Come utilizzare OpenCode](../assets/opencode/video-come-usare-opencode.jpg)](https://video.wixstatic.com/video/600582_44a6507e6875458fb5f395ddadecbcfc/1080p/mp4/file.mp4)
+> [!NOTE]
+> **Clicca sull'immagine di anteprima** per aprire e riprodurre il video.
+
+<a href="https://video.wixstatic.com/video/600582_44a6507e6875458fb5f395ddadecbcfc/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
+  <img src="../assets/opencode/video-come-usare-opencode.jpg" alt="Guarda il video: Come utilizzare OpenCode">
+</a>
 
 ---
 
@@ -22,7 +27,12 @@ Anche se il video dura solo 2 minuti, è stato accelerato. In realtà, il proces
 
 Alla fine del video puoi vedere quanto tempo ha impiegato per completare il lavoro.
 
-[![Guarda il video: Cosa fa l'agente](../assets/opencode/video-cosa-fa-agente.jpg)](https://video.wixstatic.com/video/600582_14c50c4ddc5541138fd9ce92ca5f8c05/1080p/mp4/file.mp4)
+> [!NOTE]
+> **Clicca sull'immagine di anteprima** per aprire e riprodurre il video.
+
+<a href="https://video.wixstatic.com/video/600582_14c50c4ddc5541138fd9ce92ca5f8c05/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
+  <img src="../assets/opencode/video-cosa-fa-agente.jpg" alt="Guarda il video: Cosa fa l'agente">
+</a>
 
 ---
 
@@ -34,7 +44,12 @@ Una volta che l'agente ha terminato, possiamo visualizzare in locale le modifich
 - **(00:14)** Se non ti trovi già nella cartella del progetto, puoi accedervi utilizzando il comando `cd your-folder-name`.
 - **(00:27)** Inserisci il comando `npm run dev:fg` per avviare l'anteprima del sito in locale.
 
-[![Guarda il video: Visualizzare cosa ha fatto l'Agent](../assets/opencode/video-visualizzare-modifiche.jpg)](https://video.wixstatic.com/video/600582_669762777a34425fa0f40b3c026a29e0/1080p/mp4/file.mp4)
+> [!NOTE]
+> **Clicca sull'immagine di anteprima** per aprire e riprodurre il video.
+
+<a href="https://video.wixstatic.com/video/600582_669762777a34425fa0f40b3c026a29e0/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
+  <img src="../assets/opencode/video-visualizzare-modifiche.jpg" alt="Guarda il video: Visualizzare cosa ha fatto l'Agent">
+</a>
 
 ---
 
@@ -44,10 +59,20 @@ Una volta che l'agente ha terminato, possiamo visualizzare in locale le modifich
 
 Poiché l'agente deve eseguire diversi passaggi, come test, verifiche, ottimizzazione e build del progetto, la procedura potrebbe richiedere alcuni minuti. È del tutto normale!
 
-[![Guarda il video: Pubblicare modifiche](../assets/opencode/video-pubblicare-modifiche.jpg)](https://video.wixstatic.com/video/600582_28b35679cb9a476bb0b3cbc177bb352a/1080p/mp4/file.mp4)
+> [!NOTE]
+> **Clicca sull'immagine di anteprima** per aprire e riprodurre il video.
+
+<a href="https://video.wixstatic.com/video/600582_28b35679cb9a476bb0b3cbc177bb352a/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
+  <img src="../assets/opencode/video-pubblicare-modifiche.jpg" alt="Guarda il video: Pubblicare modifiche">
+</a>
 
 ---
 
 ## 🟢 E così appare la pagina "Dimostrazione" una volta pubblicata sul sito!
 
-[![Guarda il video: La pagina "Dimostrazione" pubblicata](../assets/opencode/video-pagina-dimostrazione.jpg)](https://video.wixstatic.com/video/600582_de0d5b91b2ab4fb18aeb29698874a130/1080p/mp4/file.mp4)
+> [!NOTE]
+> **Clicca sull'immagine di anteprima** per aprire e riprodurre il video.
+
+<a href="https://video.wixstatic.com/video/600582_de0d5b91b2ab4fb18aeb29698874a130/1080p/mp4/file.mp4" target="_blank" rel="noopener noreferrer">
+  <img src="../assets/opencode/video-pagina-dimostrazione.jpg" alt="Guarda il video: La pagina Dimostrazione pubblicata">
+</a>
